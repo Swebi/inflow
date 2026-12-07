@@ -5,7 +5,7 @@
 Inflow is a Chrome side panel for Gmail. It finds the deadlines, events and to-dos hiding in your email, drafts the Google Calendar event or Google Task, and waits for your yes before anything goes anywhere.
 
 <p align="center">
-  <img src="assets/screenshots/dashboard.png" alt="Inflow side panel open next to Gmail, showing suggestions that need review" width="900">
+  <img width="900" alt="image" src="https://github.com/user-attachments/assets/eba39415-7a9b-451e-b6c6-6b30348e9ee1" />
 </p>
 
 ## What it does
@@ -20,9 +20,20 @@ It ignores the noise on purpose: receipts, security alerts, newsletters and soci
 
 ## Screenshots
 
-| Reviewing a suggestion | Scanning the open email | Getting started |
-|---|---|---|
-| <img src="assets/screenshots/review.png" alt="Swipeable review sheet for a suggestion" width="280"> | <img src="assets/screenshots/scan.png" alt="Extracted events from the open email in an edit drawer" width="280"> | <img src="assets/screenshots/landing.png" alt="Inflow welcome screen" width="280"> |
+### 1. Getting started
+
+<img width="900" alt="Getting started" src="https://github.com/user-attachments/assets/7aabfd99-7c75-4916-93e7-24a22343cfef" />
+
+### 2. Reviewing a suggestion
+
+<img width="900" alt="Reviewing a suggestion" src="https://github.com/user-attachments/assets/53f9d54e-fa7a-4b28-b93d-f32ebe0ae4b4" />
+
+<img width="900" alt="Reviewing multiple suggestions" src="https://github.com/user-attachments/assets/cb671769-0639-48ad-95c5-3f668ffd38db" />
+
+### 3. Scanning an Email
+
+<img width="900" alt="file-89af2985d3f90134983471bacf5b38c2" src="https://github.com/user-attachments/assets/ce3f648e-fd7b-439b-8856-806b4d452059" />
+
 
 ## How it works
 
