@@ -2,7 +2,7 @@
 
 **Never miss what's buried in your inbox.**
 
-Inflow is a Chrome side panel for Gmail. It finds the deadlines, events and to-dos hiding in your email, drafts the Google Calendar event or Google Task, and waits for your yes before anything goes anywhere.
+Inflow is a Chrome extension and agent for Gmail. It finds the deadlines, events and to-dos hiding in your email, drafts the Google Calendar event or Google Task, and waits for your yes before anything goes anywhere.
 
 <p align="center">
   <img width="900" alt="image" src="https://github.com/user-attachments/assets/eba39415-7a9b-451e-b6c6-6b30348e9ee1" />
